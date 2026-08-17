@@ -203,6 +203,13 @@ export const games = [
         thumbnail: "https://images.unsplash.com/photo-1613771404784-3a5686aa2be3?w=500&auto=format&fit=crop&q=80",
         url: "https://classicgamezone.com/games/pokemon-elite-redux",
         category: "Adventure"
+    },
+    {
+        id: "pokemon-pokerogue",
+        title: "PokéRogue",
+        thumbnail: "https://raw.githubusercontent.com/pagefaultgames/pokerogue-assets/main/images/app_icons/logo_512.png",
+        url: "https://www.play-games.com/iframe/39711.html",
+        category: "Adventure"
     }
 ];
 
