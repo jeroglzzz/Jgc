@@ -219,10 +219,38 @@ export const games = [
         category: "IO"
     },
     {
+        id: "bloxd-io",
+        title: "Bloxd.io",
+        thumbnail: "./bloxd-io.jpg",
+        url: "https://games.crazygames.com/en_US/bloxdhop-io/index.html?v=2.8",
+        category: "IO"
+    },
+    {
+        id: "shell-shockers",
+        title: "Shell Shockers",
+        thumbnail: "https://i.pinimg.com/1200x/6a/ee/b7/6aeeb74002e9786da44fa12eddadf1ce.jpg",
+        url: "https://games.crazygames.com/en_US/shellshockersio/index.html",
+        category: "IO"
+    },
+    {
         id: "pokemon-odyssey",
         title: "Pokémon Odyssey",
         thumbnail: "https://i.pinimg.com/236x/02/61/f7/0261f7cab89ef00bd2b95d11d00ab310.jpg",
         url: "https://www.classicemu.com/en/games/pokemon-odyssey/play.html",
+        category: "Adventure"
+    },
+    {
+        id: "pokemon-crown",
+        title: "Pokémon Crown",
+        thumbnail: "./pokemon-crown.jpg",
+        url: "https://www.retrogames.cc/embed/44327-pokemon-crown-beta-1-v9.html",
+        category: "Adventure"
+    },
+    {
+        id: "pokemon-light-platinum",
+        title: "Pokémon Light Platinum",
+        thumbnail: "https://i.pinimg.com/736x/33/c8/63/33c86322adcd25702299bda259c98fa3.jpg",
+        url: "https://w8.snokido.com/embed/pokemon-light-platinum",
         category: "Adventure"
     }
 ];
