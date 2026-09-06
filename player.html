@@ -284,7 +284,7 @@
             .hide-mobile { display: none; }
         }
     </style>
-    <link rel="stylesheet" href="/emulatorjs/data/emulator.css" onerror="this.onerror=null;">
+    <link rel="stylesheet" href="./emulatorjs/data/emulator.css" onerror="this.onerror=null;">
 </head>
 <body>
     <!-- HEADER -->
@@ -362,31 +362,31 @@
                             Juegos Pokémon incluidos (Sin bloqueos):
                         </h4>
                         <div class="rom-grid">
-                            <button class="rom-btn" onclick="selectRom('/roms/pokemon-fusion-3.7z', 'Pokémon Fusion 3', 'gba')">
+                            <button class="rom-btn" onclick="selectRom('roms/pokemon-fusion-3.7z', 'Pokémon Fusion 3', 'gba')">
                                 <span class="rom-btn-title">Pokémon Fusion 3</span>
                                 <span class="rom-btn-tag">GBA • ROM Local</span>
                             </button>
-                            <button class="rom-btn" onclick="selectRom('/roms/pokemon-emerald.gba', 'Pokémon Emerald', 'gba')">
+                            <button class="rom-btn" onclick="selectRom('roms/pokemon-emerald.gba', 'Pokémon Emerald', 'gba')">
                                 <span class="rom-btn-title">Pokémon Emerald</span>
                                 <span class="rom-btn-tag">GBA • ROM Local</span>
                             </button>
-                            <button class="rom-btn" onclick="selectRom('/roms/pokemon-red.gba', 'Pokémon FireRed / Red', 'gba')">
+                            <button class="rom-btn" onclick="selectRom('roms/pokemon-red.gba', 'Pokémon FireRed / Red', 'gba')">
                                 <span class="rom-btn-title">Pokémon FireRed / Red</span>
                                 <span class="rom-btn-tag">GBA • ROM Local</span>
                             </button>
-                            <button class="rom-btn" onclick="selectRom('/roms/pokemon-leafgreen.gba', 'Pokémon LeafGreen', 'gba')">
+                            <button class="rom-btn" onclick="selectRom('roms/pokemon-leafgreen.gba', 'Pokémon LeafGreen', 'gba')">
                                 <span class="rom-btn-title">Pokémon LeafGreen</span>
                                 <span class="rom-btn-tag">GBA • ROM Local</span>
                             </button>
-                            <button class="rom-btn" onclick="selectRom('/roms/pokemon-ruby.gba', 'Pokémon Ruby', 'gba')">
+                            <button class="rom-btn" onclick="selectRom('roms/pokemon-ruby.gba', 'Pokémon Ruby', 'gba')">
                                 <span class="rom-btn-title">Pokémon Ruby</span>
                                 <span class="rom-btn-tag">GBA • ROM Local</span>
                             </button>
-                            <button class="rom-btn" onclick="selectRom('/roms/pokemon-sapphire.gba', 'Pokémon Sapphire', 'gba')">
+                            <button class="rom-btn" onclick="selectRom('roms/pokemon-sapphire.gba', 'Pokémon Sapphire', 'gba')">
                                 <span class="rom-btn-title">Pokémon Sapphire</span>
                                 <span class="rom-btn-tag">GBA • ROM Local</span>
                             </button>
-                            <button class="rom-btn" onclick="selectRom('/roms/pokemon-florasky.gba', 'Pokémon Flora Sky', 'gba')">
+                            <button class="rom-btn" onclick="selectRom('roms/pokemon-florasky.gba', 'Pokémon Flora Sky', 'gba')">
                                 <span class="rom-btn-title">Pokémon Flora Sky</span>
                                 <span class="rom-btn-tag">GBA • ROM Local</span>
                             </button>
@@ -398,19 +398,19 @@
                             Otros clásicos GBA incluidos:
                         </h4>
                         <div class="rom-grid">
-                            <button class="rom-btn" onclick="selectRom('/roms/mariokart.gba', 'Mario Kart Super Circuit', 'gba')">
+                            <button class="rom-btn" onclick="selectRom('roms/mariokart.gba', 'Mario Kart Super Circuit', 'gba')">
                                 <span class="rom-btn-title">Mario Kart</span>
                                 <span class="rom-btn-tag">GBA • Local</span>
                             </button>
-                            <button class="rom-btn" onclick="selectRom('/roms/zelda_minish.gba', 'The Legend of Zelda: Minish Cap', 'gba')">
+                            <button class="rom-btn" onclick="selectRom('roms/zelda_minish.gba', 'The Legend of Zelda: Minish Cap', 'gba')">
                                 <span class="rom-btn-title">Zelda: Minish Cap</span>
                                 <span class="rom-btn-tag">GBA • Local</span>
                             </button>
-                            <button class="rom-btn" onclick="selectRom('/roms/supermarioadvance.gba', 'Super Mario Advance', 'gba')">
+                            <button class="rom-btn" onclick="selectRom('roms/supermarioadvance.gba', 'Super Mario Advance', 'gba')">
                                 <span class="rom-btn-title">Super Mario Advance</span>
                                 <span class="rom-btn-tag">GBA • Local</span>
                             </button>
-                            <button class="rom-btn" onclick="selectRom('/roms/sonic_advance.gba', 'Sonic Advance', 'gba')">
+                            <button class="rom-btn" onclick="selectRom('roms/sonic_advance.gba', 'Sonic Advance', 'gba')">
                                 <span class="rom-btn-title">Sonic Advance</span>
                                 <span class="rom-btn-tag">GBA • Local</span>
                             </button>
@@ -443,9 +443,19 @@
 
     <script>
         const params = new URLSearchParams(window.location.search);
-        let currentRom = params.get('rom') || '/roms/pokemon-emerald.gba';
+        let currentRom = params.get('rom') || 'roms/pokemon-emerald.gba';
         let currentTitle = params.get('title') || 'Pokémon Emerald';
         let currentCore = params.get('core') || 'gba';
+
+        function resolveAppUrl(path) {
+            if (!path) return path;
+            if (path.startsWith('blob:') || path.startsWith('http://') || path.startsWith('https://') || path.startsWith('data:')) {
+                return path;
+            }
+            const cleanPath = path.replace(/^\//, '');
+            const base = new URL('./', window.location.href).href;
+            return new URL(cleanPath, base).href;
+        }
 
         function updateUIHeader() {
             document.getElementById('game-title').textContent = currentTitle;
@@ -460,18 +470,23 @@
 
             const overlay = document.getElementById('loader-overlay');
             overlay.style.display = 'flex';
-            document.getElementById('loader-text').textContent = 'Cargando ' + title + '...';
+            document.getElementById('loader-text').textContent = 'Iniciando ' + title + '...';
 
             const container = document.getElementById('game');
             container.innerHTML = '';
+
+            const resolvedRom = resolveAppUrl(romUrl);
+            const localDataPath = resolveAppUrl('emulatorjs/data/');
+            const localLoaderScript = resolveAppUrl('emulatorjs/data/loader.js');
+            const cdnDataPath = 'https://cdn.emulatorjs.org/latest/data/';
+            const cdnLoaderScript = 'https://cdn.emulatorjs.org/latest/data/loader.js';
 
             // Configurar variables globales de EmulatorJS
             window.EJS_player = '#game';
             window.EJS_core = core;
             window.EJS_gameName = title;
-            window.EJS_gameUrl = romUrl;
-            // Todo se carga desde nuestro servidor de Google Cloud Run
-            window.EJS_pathtodata = '/emulatorjs/data/';
+            window.EJS_gameUrl = resolvedRom;
+            window.EJS_pathtodata = localDataPath;
             window.EJS_startOnLoaded = true;
             window.EJS_autorun = true;
             window.EJS_volume = 0.8;
@@ -483,32 +498,48 @@
                 overlay.style.display = 'none';
             };
 
-            // Eliminar scripts anteriores de loader si existieran
             const existingScript = document.getElementById('ejs-loader-script');
             if (existingScript) existingScript.remove();
 
-            const script = document.createElement('script');
-            script.id = 'ejs-loader-script';
-            script.src = '/emulatorjs/data/loader.js';
-            script.async = true;
+            function loadScript(src, onSuccess, onError) {
+                const s = document.createElement('script');
+                s.id = 'ejs-loader-script';
+                s.src = src;
+                s.async = true;
+                s.onload = onSuccess;
+                s.onerror = onError;
+                document.body.appendChild(s);
+            }
 
-            script.onload = () => {
+            // Primer intento: Cargar desde archivos locales (100% sin bloqueos escolares)
+            loadScript(localLoaderScript, () => {
                 setTimeout(() => {
                     overlay.style.display = 'none';
                 }, 2800);
-            };
-
-            script.onerror = () => {
-                overlay.innerHTML = `
-                    <div style="color: #ef4444; font-weight: bold; margin-bottom: 10px;">Error al cargar emulador local</div>
-                    <p style="font-size: 12px; color: #94a3b8; max-width: 320px; margin-bottom: 12px;">
-                        Verifica que tu navegador tenga WebAssembly activado.
-                    </p>
-                    <button class="btn btn-primary" onclick="window.location.reload()">Reintentar</button>
-                `;
-            };
-
-            document.body.appendChild(script);
+            }, () => {
+                console.warn('Loader local no disponible en esta ruta. Activando respaldo CDN...');
+                document.getElementById('loader-text').textContent = 'Conectando emulador (modo redundante)...';
+                window.EJS_pathtodata = cdnDataPath;
+                
+                // Segundo intento: Cargar desde CDN oficial de EmulatorJS
+                loadScript(cdnLoaderScript, () => {
+                    setTimeout(() => {
+                        overlay.style.display = 'none';
+                    }, 2800);
+                }, () => {
+                    overlay.innerHTML = `
+                        <div style="color: #ef4444; font-weight: bold; margin-bottom: 8px; font-size: 15px;">Aviso del Emulador</div>
+                        <p style="font-size: 12px; color: #94a3b8; max-width: 340px; margin-bottom: 14px; line-height: 1.5;">
+                            No se pudo inicializar el núcleo automáticamente para esta URL. Puedes cargar tu propia ROM (.gba/.zip) directamente o reintentar.
+                        </p>
+                        <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
+                            <button class="btn btn-primary" onclick="document.getElementById('file-input').click()">Cargar mi ROM</button>
+                            <button class="btn" onclick="openRomSelector()">Elegir Juego</button>
+                            <button class="btn" onclick="window.location.reload()">Reintentar</button>
+                        </div>
+                    `;
+                });
+            });
         }
 
         function selectRom(romUrl, title, core) {

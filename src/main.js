@@ -110,8 +110,8 @@ export const games = [
         id: "pokemon-red",
         title: "Pokémon FireRed / Red",
         thumbnail: "https://i.pinimg.com/736x/34/51/6a/34516a812ed2e7935af90016cc0c6a87.jpg",
-        url: "./player.html?rom=%2Froms%2Fpokemon-red.gba&title=Pok%C3%A9mon%20FireRed%20%2F%20Red&core=gba",
-        rom: "/roms/pokemon-red.gba",
+        url: "./player.html?rom=roms%2Fpokemon-red.gba&title=Pok%C3%A9mon%20FireRed%20%2F%20Red&core=gba",
+        rom: "roms/pokemon-red.gba",
         core: "gba",
         category: "Adventure"
     },
@@ -119,8 +119,8 @@ export const games = [
         id: "pokemon-emerald",
         title: "Pokémon Emerald",
         thumbnail: "https://www.webmulator.com/img/roms/thumbs/pokemon-emerlad-thumb.jpg",
-        url: "./player.html?rom=%2Froms%2Fpokemon-emerald.gba&title=Pok%C3%A9mon%20Emerald&core=gba",
-        rom: "/roms/pokemon-emerald.gba",
+        url: "./player.html?rom=roms%2Fpokemon-emerald.gba&title=Pok%C3%A9mon%20Emerald&core=gba",
+        rom: "roms/pokemon-emerald.gba",
         core: "gba",
         category: "Adventure"
     },
@@ -128,8 +128,8 @@ export const games = [
         id: "pokemon-fusion-3",
         title: "Pokémon Fusion 3",
         thumbnail: "https://www.webmulator.com/img/roms/thumbs/pokemon-fusion-3-gba-thumb.jpg",
-        url: "./player.html?rom=%2Froms%2Fpokemon-fusion-3.7z&title=Pok%C3%A9mon%20Fusion%203&core=gba",
-        rom: "/roms/pokemon-fusion-3.7z",
+        url: "./player.html?rom=roms%2Fpokemon-fusion-3.7z&title=Pok%C3%A9mon%20Fusion%203&core=gba",
+        rom: "roms/pokemon-fusion-3.7z",
         core: "gba",
         category: "Adventure"
     },
@@ -137,8 +137,8 @@ export const games = [
         id: "pokemon-leafgreen",
         title: "Pokémon LeafGreen",
         thumbnail: "https://i.pinimg.com/736x/34/51/6a/34516a812ed2e7935af90016cc0c6a87.jpg",
-        url: "./player.html?rom=%2Froms%2Fpokemon-leafgreen.gba&title=Pok%C3%A9mon%20LeafGreen&core=gba",
-        rom: "/roms/pokemon-leafgreen.gba",
+        url: "./player.html?rom=roms%2Fpokemon-leafgreen.gba&title=Pok%C3%A9mon%20LeafGreen&core=gba",
+        rom: "roms/pokemon-leafgreen.gba",
         core: "gba",
         category: "Adventure"
     },
@@ -146,8 +146,8 @@ export const games = [
         id: "pokemon-ruby",
         title: "Pokémon Ruby",
         thumbnail: "https://i.pinimg.com/736x/34/51/6a/34516a812ed2e7935af90016cc0c6a87.jpg",
-        url: "./player.html?rom=%2Froms%2Fpokemon-ruby.gba&title=Pok%C3%A9mon%20Ruby&core=gba",
-        rom: "/roms/pokemon-ruby.gba",
+        url: "./player.html?rom=roms%2Fpokemon-ruby.gba&title=Pok%C3%A9mon%20Ruby&core=gba",
+        rom: "roms/pokemon-ruby.gba",
         core: "gba",
         category: "Adventure"
     },
@@ -155,8 +155,8 @@ export const games = [
         id: "pokemon-sapphire",
         title: "Pokémon Sapphire",
         thumbnail: "https://i.pinimg.com/736x/34/51/6a/34516a812ed2e7935af90016cc0c6a87.jpg",
-        url: "./player.html?rom=%2Froms%2Fpokemon-sapphire.gba&title=Pok%C3%A9mon%20Sapphire&core=gba",
-        rom: "/roms/pokemon-sapphire.gba",
+        url: "./player.html?rom=roms%2Fpokemon-sapphire.gba&title=Pok%C3%A9mon%20Sapphire&core=gba",
+        rom: "roms/pokemon-sapphire.gba",
         core: "gba",
         category: "Adventure"
     },
@@ -164,8 +164,8 @@ export const games = [
         id: "pokemon-florasky",
         title: "Pokémon Flora Sky",
         thumbnail: "https://www.webmulator.com/img/roms/thumbs/pokemon-emerlad-thumb.jpg",
-        url: "./player.html?rom=%2Froms%2Fpokemon-florasky.gba&title=Pok%C3%A9mon%20Flora%20Sky&core=gba",
-        rom: "/roms/pokemon-florasky.gba",
+        url: "./player.html?rom=roms%2Fpokemon-florasky.gba&title=Pok%C3%A9mon%20Flora%20Sky&core=gba",
+        rom: "roms/pokemon-florasky.gba",
         core: "gba",
         category: "Adventure"
     },
@@ -173,8 +173,8 @@ export const games = [
         id: "mario-kart-gba",
         title: "Mario Kart: Super Circuit",
         thumbnail: "https://i.pinimg.com/1200x/da/1b/bc/da1bbc70e0072b21eac07dc0282bbeea.jpg",
-        url: "./player.html?rom=%2Froms%2Fmariokart.gba&title=Mario%20Kart%20Super%20Circuit&core=gba",
-        rom: "/roms/mariokart.gba",
+        url: "./player.html?rom=roms%2Fmariokart.gba&title=Mario%20Kart%20Super%20Circuit&core=gba",
+        rom: "roms/mariokart.gba",
         core: "gba",
         category: "Racing"
     },
@@ -182,8 +182,8 @@ export const games = [
         id: "zelda-minish-cap",
         title: "Zelda: The Minish Cap",
         thumbnail: "https://i.pinimg.com/736x/4d/83/89/4d83893bc4e9db60dde7364ca4f1342c.jpg",
-        url: "./player.html?rom=%2Froms%2Fzelda_minish.gba&title=Zelda%20The%20Minish%20Cap&core=gba",
-        rom: "/roms/zelda_minish.gba",
+        url: "./player.html?rom=roms%2Fzelda_minish.gba&title=Zelda%20The%20Minish%20Cap&core=gba",
+        rom: "roms/zelda_minish.gba",
         core: "gba",
         category: "Adventure"
     },
@@ -191,8 +191,8 @@ export const games = [
         id: "super-mario-advance",
         title: "Super Mario Advance",
         thumbnail: "https://i.pinimg.com/736x/4d/83/89/4d83893bc4e9db60dde7364ca4f1342c.jpg",
-        url: "./player.html?rom=%2Froms%2Fsupermarioadvance.gba&title=Super%20Mario%20Advance&core=gba",
-        rom: "/roms/supermarioadvance.gba",
+        url: "./player.html?rom=roms%2Fsupermarioadvance.gba&title=Super%20Mario%20Advance&core=gba",
+        rom: "roms/supermarioadvance.gba",
         core: "gba",
         category: "Adventure"
     },
@@ -200,8 +200,8 @@ export const games = [
         id: "sonic-advance",
         title: "Sonic Advance",
         thumbnail: "https://i.pinimg.com/736x/02/c8/10/02c810eb31916fe4f3d90ffdd9546954.jpg",
-        url: "./player.html?rom=%2Froms%2Fsonic_advance.gba&title=Sonic%20Advance&core=gba",
-        rom: "/roms/sonic_advance.gba",
+        url: "./player.html?rom=roms%2Fsonic_advance.gba&title=Sonic%20Advance&core=gba",
+        rom: "roms/sonic_advance.gba",
         core: "gba",
         category: "Action"
     },
@@ -209,14 +209,14 @@ export const games = [
         id: "pokemon-unbound",
         title: "Pokémon Unbound",
         thumbnail: "https://i.pinimg.com/1200x/53/8e/77/538e77453061ede2f5d488c6436b86ef.jpg",
-        url: "./player.html?rom=%2Froms%2Fpokemon-emerald.gba&title=Pok%C3%A9mon%20Unbound&core=gba",
+        url: "./player.html?rom=roms%2Fpokemon-emerald.gba&title=Pok%C3%A9mon%20Unbound&core=gba",
         category: "Adventure"
     },
     {
         id: "pokemon-firered-rocket-edition",
         title: "Pokémon FireRed: Rocket Edition",
         thumbnail: "https://www.webmulator.com/img/roms/thumbs/pokemon-firered-rocket-edition-thumb.jpg",
-        url: "./player.html?rom=%2Froms%2Fpokemon-red.gba&title=Pok%C3%A9mon%20FireRed%20Rocket&core=gba",
+        url: "./player.html?rom=roms%2Fpokemon-red.gba&title=Pok%C3%A9mon%20FireRed%20Rocket&core=gba",
         category: "Adventure"
     },
     {
