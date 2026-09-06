@@ -2,217 +2,13 @@
 
 export const games = [
     {
-        id: "retro-bowl",
-        title: "Retro Bowl",
-        thumbnail: "https://i.pinimg.com/736x/a4/d0/f8/a4d0f85ce65fc861379eb3eb631efd45.jpg",
-        url: "https://webglmath.github.io/retro-bowl/",
-        category: "Sports"
-    },
-    {
-        id: "kour-io",
-        title: "Kour.io",
-        thumbnail: "https://th.bing.com/th/id/OIP.D1yIKGvcEsXHLkBQkSnNOgHaEH?w=323&h=180&c=7&r=0&o=7&pid=1.7&rm=3",
-        url: "https://kour.io/?msn=true&msstart_sdk_init=eyJwYXJlbnRPcmlnaW4iOiJodHRwczovL3d3dy5tc24uY29tIiwiY2xpZW50SWQiOiIwNkI4ODAyMjA5N0Y2NEM1MkVCQjkzODAwOERFNjU1MSIsImxvY2FsZSI6ImVzLWFyIiwiZW50cnlQb2ludElkIjoiIiwic3dpdGNoR2FtZVBheWxvYWQiOnsic3dpdGNoZWRUbyI6IjluMG53ZjRoYmI3tCIsInZhbHVlIjp7fX19",
-        category: "FPS"
-    },
-    {
-        id: "basket-random",
-        title: "Basket Random",
-        thumbnail: "https://i.pinimg.com/736x/47/4d/64/474d64ca1b18833be3ad43604a156c14.jpg",
-        url: "https://basketrandom.pro/game/basket-random/?key=y8&value=default",
-        category: "Sports"
-    },
-    {
-        id: "drift-boss",
-        title: "Drift Boss",
-        thumbnail: "https://i.pinimg.com/1200x/e1/17/88/e11788246ba3e0c9e97d16607d9119c4.jpg",
-        url: "https://storage.y8.com/y8-studio/html5/common/drift_boss_v3/?key=8465263&value=238115",
-        category: "Racing"
-    },
-    {
-        id: "bitlife",
-        title: "BitLife",
-        thumbnail: "https://i.pinimg.com/236x/52/48/7a/52487a226983acfd8c197d9b4d294056.jpg",
-        url: "https://1727859.github.io/cyanidegames/bitlife/index.html",
-        category: "Simulation"
-    },
-    {
-        id: "moto-x3m",
-        title: "Moto X3M",
-        thumbnail: "https://i.pinimg.com/736x/a2/df/6e/a2df6e972056dafa9bcefe9b35dd2045.jpg",
-        url: "https://storage.y8.com/y8-studio/html5/madpuffers/MotoX3M_3_new/?key=2365427&value=121653",
-        category: "Racing"
-    },
-    {
-        id: "soccer-random",
-        title: "Soccer Random",
-        thumbnail: "https://i.pinimg.com/736x/02/7f/fc/027ffc9268a8bdca0faef7e5f5efdb85.jpg",
-        url: "https://html5.gamedistribution.com/rvvASMiM/308d826f20034d7b972f25258c8d0a44/index.html?gd_sdk_referrer_url=https%3A%2F%2Fes.y8.com%2Fgames%2Fsoccer_random&key=y8&value=default&gd_zone_config=eyJwYXJlbnRVUkwiOiJodHRwczovL2VzLnk4LmNvbS9nYW1lcy9zb2NjZXJfcmFuZG9tIiwicGFyZW50RG9tYWluIjoiZXMueTguY29tIiwidG9wRG9tYWluIjoiZXMueTguY29tIiwiaGFzSW1wcmVzc2lvbiI6ZmFsc2UsImxvYWRlckVuYWJsZWQiOnRydWUsImhvc3QiOiJodG1sNS5nYW1lZGlzdHJpYnV0aW9uLmNvbSIsInZlcnNpb24iOiIxLjUuMTgifQ%253D%253D",
-        category: "Sports"
-    },
-    {
-        id: "superfighters",
-        title: "Superfighters",
-        thumbnail: "https://i.pinimg.com/736x/84/5a/fe/845afefcc1596a335853da00a8b5b86d.jpg",
-        url: "https://html5.gamedistribution.com/rvvASMiM/a7a878d376bf4223adc51d2ba04fb77c/index.html?gd_sdk_referrer_url=https%3A%2F%2Fes.y8.com%2Fgames%2Fsuperfighters&key=y8&value=default&gd_zone_config=eyJwYXJlbnRVUkwiOiJodHRwczovL2VzLnk4LmNvbS9nYW1lcy9zdXBlcmZpZ2h0ZXJzIiwicGFyZW50RG9tYWluIjoiZXMueTguY29tIiwidG9wRG9tYWluIjoiZXMueTguY29tIiwiaGFzSW1wcmVzc2lvbiI6ZmFsc2UsImxvYWRlckVuYWJsZWQiOnRydWUsImhvc3QiOiJodG1sNS5nYW1lZGlzdHJpYnV0aW9uLmNvbSIsInZlcnNpb24iOiIxLjUuMTgifQ%253D%253D",
-        category: "Action"
-    },
-    {
-        id: "death-run",
-        title: "Death Run",
-        thumbnail: "https://picsum.photos/seed/deathrun/400/300",
-        url: "https://storage.y8.com/y8-studio/unity_webgl/bitlaslt/death_run_wasm_v1/?key=y8&ratio_tolerant=true&value=default",
-        category: "Action"
-    },
-    {
-        id: "rally-point-2",
-        title: "Rally Point 2",
-        thumbnail: "https://i.pinimg.com/736x/66/fc/bf/66fcbf77eda1a983d83cdb2cc30d5f25.jpg",
-        url: "https://html5.gamedistribution.com/rvvASMiM/7b4823bb11e04e2391c07fc53c5c4924/index.html?gd_sdk_referrer_url=https%3A%2F%2Fes.y8.com%2Fgames%2Frally_point_2_&key=y8&value=default&gd_zone_config=eyJwYXJlbnRVUkwiOiJodHRwczovL2VzLnk4LmNvbS9nYW1lcy9yYWxseV9wb2ludF8yXyIsInBhcmVudERvbWFpbiI6ImVzLnk4LmNvbSIsInRvcERvbWFpbiI6ImVzLnk4LmNvbSIsImhhc0ltcHJlc3Npb24iOmZhbHNlLCJsb2FkZXJFbmFibGVkIjp0cnVlLCJob3N0IjoiaHRtbDUuZ2FtZWRpc3RyaWJ1dGlvbi5jb20iLCJ2ZXJzaW9uIjoiMS41LjE4In0%3D",
-        category: "Racing"
-    },
-    {
-        id: "fnaf-epstein-3",
-        title: "Five Nights at Epstein's 3",
-        thumbnail: "https://picsum.photos/seed/fnafep3/400/300",
-        url: "https://www.archive.play-games.com/games/FNAF/five-nights-at-epsteins/3/index.html",
-        category: "Horror"
-    },
-    {
-        id: "smash-karts",
-        title: "Smash Karts",
-        thumbnail: "https://i.pinimg.com/1200x/da/1b/bc/da1bbc70e0072b21eac07dc0282bbeea.jpg",
-        url: "https://smashkarts.io/",
-        category: "Racing"
-    },
-    {
-        id: "snake-io",
-        title: "Snake.io",
-        thumbnail: "https://i.pinimg.com/736x/c8/33/d3/c833d36150145eedc22bfb776f3a080b.jpg",
-        url: "https://snake.io/",
-        category: "IO"
-    },
-    {
-        id: "moto-x3m-pool-party",
-        title: "Moto X3M Pool Party",
-        thumbnail: "https://i.pinimg.com/736x/4d/26/ea/4d26ea45901779cfc13a78b5d327b990.jpg",
-        url: "https://html5.gamedistribution.com/f804d079d19f44d3b951ead4588e974a/",
-        category: "Racing"
-    },
-    {
-        id: "granny",
-        title: "Granny",
-        thumbnail: "https://i.pinimg.com/736x/a6/b1/2f/a6b12f2d5d6d976eb3c6bbe5a08f123d.jpg",
-        url: "https://db.duckmath.org/html/granny/index.html",
-        category: "Horror"
-    },
-    {
-        id: "pokemon-red",
-        title: "Pokémon FireRed / Red",
-        thumbnail: "https://i.pinimg.com/736x/34/51/6a/34516a812ed2e7935af90016cc0c6a87.jpg",
-        url: "./player.html?rom=roms%2Fpokemon-red.gba&title=Pok%C3%A9mon%20FireRed%20%2F%20Red&core=gba",
-        rom: "roms/pokemon-red.gba",
-        core: "gba",
-        category: "Adventure"
-    },
-    {
-        id: "pokemon-emerald",
-        title: "Pokémon Emerald",
-        thumbnail: "https://www.webmulator.com/img/roms/thumbs/pokemon-emerlad-thumb.jpg",
-        url: "./player.html?rom=roms%2Fpokemon-emerald.gba&title=Pok%C3%A9mon%20Emerald&core=gba",
-        rom: "roms/pokemon-emerald.gba",
-        core: "gba",
-        category: "Adventure"
-    },
-    {
-        id: "pokemon-fusion-3",
-        title: "Pokémon Fusion 3",
-        thumbnail: "https://www.webmulator.com/img/roms/thumbs/pokemon-fusion-3-gba-thumb.jpg",
-        url: "./player.html?rom=roms%2Fpokemon-fusion-3.7z&title=Pok%C3%A9mon%20Fusion%203&core=gba",
-        rom: "roms/pokemon-fusion-3.7z",
-        core: "gba",
-        category: "Adventure"
-    },
-    {
-        id: "pokemon-leafgreen",
-        title: "Pokémon LeafGreen",
-        thumbnail: "https://i.pinimg.com/736x/34/51/6a/34516a812ed2e7935af90016cc0c6a87.jpg",
-        url: "./player.html?rom=roms%2Fpokemon-leafgreen.gba&title=Pok%C3%A9mon%20LeafGreen&core=gba",
-        rom: "roms/pokemon-leafgreen.gba",
-        core: "gba",
-        category: "Adventure"
-    },
-    {
-        id: "pokemon-ruby",
-        title: "Pokémon Ruby",
-        thumbnail: "https://i.pinimg.com/736x/34/51/6a/34516a812ed2e7935af90016cc0c6a87.jpg",
-        url: "./player.html?rom=roms%2Fpokemon-ruby.gba&title=Pok%C3%A9mon%20Ruby&core=gba",
-        rom: "roms/pokemon-ruby.gba",
-        core: "gba",
-        category: "Adventure"
-    },
-    {
-        id: "pokemon-sapphire",
-        title: "Pokémon Sapphire",
-        thumbnail: "https://i.pinimg.com/736x/34/51/6a/34516a812ed2e7935af90016cc0c6a87.jpg",
-        url: "./player.html?rom=roms%2Fpokemon-sapphire.gba&title=Pok%C3%A9mon%20Sapphire&core=gba",
-        rom: "roms/pokemon-sapphire.gba",
-        core: "gba",
-        category: "Adventure"
-    },
-    {
-        id: "pokemon-florasky",
-        title: "Pokémon Flora Sky",
-        thumbnail: "https://www.webmulator.com/img/roms/thumbs/pokemon-emerlad-thumb.jpg",
-        url: "./player.html?rom=roms%2Fpokemon-florasky.gba&title=Pok%C3%A9mon%20Flora%20Sky&core=gba",
-        rom: "roms/pokemon-florasky.gba",
-        core: "gba",
-        category: "Adventure"
-    },
-    {
-        id: "mario-kart-gba",
-        title: "Mario Kart: Super Circuit",
-        thumbnail: "https://i.pinimg.com/1200x/da/1b/bc/da1bbc70e0072b21eac07dc0282bbeea.jpg",
-        url: "./player.html?rom=roms%2Fmariokart.gba&title=Mario%20Kart%20Super%20Circuit&core=gba",
-        rom: "roms/mariokart.gba",
-        core: "gba",
-        category: "Racing"
-    },
-    {
-        id: "zelda-minish-cap",
-        title: "Zelda: The Minish Cap",
-        thumbnail: "https://i.pinimg.com/736x/4d/83/89/4d83893bc4e9db60dde7364ca4f1342c.jpg",
-        url: "./player.html?rom=roms%2Fzelda_minish.gba&title=Zelda%20The%20Minish%20Cap&core=gba",
-        rom: "roms/zelda_minish.gba",
-        core: "gba",
-        category: "Adventure"
-    },
-    {
-        id: "super-mario-advance",
-        title: "Super Mario Advance",
-        thumbnail: "https://i.pinimg.com/736x/4d/83/89/4d83893bc4e9db60dde7364ca4f1342c.jpg",
-        url: "./player.html?rom=roms%2Fsupermarioadvance.gba&title=Super%20Mario%20Advance&core=gba",
-        rom: "roms/supermarioadvance.gba",
-        core: "gba",
-        category: "Adventure"
-    },
-    {
-        id: "sonic-advance",
-        title: "Sonic Advance",
-        thumbnail: "https://i.pinimg.com/736x/02/c8/10/02c810eb31916fe4f3d90ffdd9546954.jpg",
-        url: "./player.html?rom=roms%2Fsonic_advance.gba&title=Sonic%20Advance&core=gba",
-        rom: "roms/sonic_advance.gba",
-        core: "gba",
-        category: "Action"
-    },
-    {
         id: "pokemon-unbound",
         title: "Pokémon Unbound",
         thumbnail: "covers/pokemon-unbound.webp",
         url: "./player.html?rom=roms%2Fpokemon-unbound.gba&title=Pok%C3%A9mon%20Unbound&core=gba",
         rom: "roms/pokemon-unbound.gba",
         core: "gba",
-        category: "Adventure"
+        category: "Pokémon"
     },
     {
         id: "pokemon-odyssey",
@@ -221,118 +17,16 @@ export const games = [
         url: "./player.html?rom=roms%2Fpokemon-odyssey.gba&title=Pok%C3%A9mon%20Odyssey&core=gba",
         rom: "roms/pokemon-odyssey.gba",
         core: "gba",
-        category: "Adventure"
+        category: "Pokémon"
     },
     {
-        id: "pokemon-firered-rocket-edition",
-        title: "Pokémon FireRed: Rocket Edition",
-        thumbnail: "covers/pokemon-firered-rocket-edition.jpg",
-        url: "./player.html?rom=roms%2Fpokemon-firered-rocket-edition.gba&title=Pok%C3%A9mon%20FireRed%20Rocket%20Edition&core=gba",
-        rom: "roms/pokemon-firered-rocket-edition.gba",
+        id: "pokemon-gs-chronicles",
+        title: "Pokémon GS Chronicles",
+        thumbnail: "covers/pokemon-gs-chronicles.webp",
+        url: "./player.html?rom=roms%2Fpokemon-gs-chronicles.gba&title=Pok%C3%A9mon%20GS%20Chronicles&core=gba",
+        rom: "roms/pokemon-gs-chronicles.gba",
         core: "gba",
-        category: "Adventure"
-    },
-    {
-        id: "pokemon-gaia",
-        title: "Pokémon Gaia",
-        thumbnail: "covers/pokemon-gaia.webp",
-        url: "./player.html?rom=roms%2Fpokemon-gaia.gba&title=Pok%C3%A9mon%20Gaia&core=gba",
-        rom: "roms/pokemon-gaia.gba",
-        core: "gba",
-        category: "Adventure"
-    },
-    {
-        id: "pokemon-too-many-types-2",
-        title: "Pokémon Too Many Types 2",
-        thumbnail: "covers/pokemon-too-many-types-2.webp",
-        url: "./player.html?rom=roms%2Fpokemon-too-many-types-2.gba&title=Pok%C3%A9mon%20Too%20Many%20Types%202&core=gba",
-        rom: "roms/pokemon-too-many-types-2.gba",
-        core: "gba",
-        category: "Adventure"
-    },
-    {
-        id: "baldis-basics",
-        title: "Baldi's Basics",
-        thumbnail: "https://i.pinimg.com/736x/d4/c3/23/d4c3237e0f774238480452694d5428f6.jpg",
-        url: "https://db2.duckmath.org/2026/more/baldis-basics/pre.html",
-        category: "Horror"
-    },
-    {
-        id: "1v1-lol",
-        title: "1v1.LOL",
-        thumbnail: "https://i.pinimg.com/736x/02/c8/10/02c810eb31916fe4f3d90ffdd9546954.jpg",
-        url: "https://db.duckmath.org/html/1v1lol/index.html",
-        category: "Action"
-    },
-    {
-        id: "race-survival",
-        title: "Race Survival: Arena King",
-        thumbnail: "https://i.pinimg.com/736x/b4/0d/71/b40d71d96454cf57ac5fe8f5e49964f1.jpg",
-        url: "https://db.duckmath.org/html/race_survival_arena_king/index.html",
-        category: "Racing"
-    },
-    {
-        id: "minecraft-classic",
-        title: "Minecraft",
-        thumbnail: "https://i.pinimg.com/736x/9a/31/16/9a3116733571bb94a1c57220400f747a.jpg",
-        url: "https://db.duckmath.org/html/minecraft/index.html",
-        category: "Adventure"
-    },
-    {
-        id: "super-mario-64",
-        title: "Super Mario 64",
-        thumbnail: "https://i.pinimg.com/736x/4d/83/89/4d83893bc4e9db60dde7364ca4f1342c.jpg",
-        url: "https://db.duckmath.org/html/super_mario_64/index.html",
-        category: "Adventure"
-    },
-    {
-        id: "pokemon-too-many-types",
-        title: "Pokémon: Too Many Types",
-        thumbnail: "https://th.bing.com/th/id/OIP.Iy8Ep2lUcOFa-wdzSwqbSQAAAA?w=270&h=138&c=7&r=0&o=7&pid=1.7&rm=3",
-        url: "https://www.play-games.com/iframe/39233.html",
-        category: "Adventure"
-    },
-    {
-        id: "pokemon-elite-redux",
-        title: "Pokémon Elite Redux",
-        thumbnail: "https://i.pinimg.com/736x/a2/20/3e/a2203e45d4ed996930de4373203e6cc2.jpg",
-        url: "https://www.classicemu.com/en/games/pokemon-elite-redux/play.html",
-        category: "Adventure"
-    },
-    {
-        id: "pokemon-pokerogue",
-        title: "PokéRogue",
-        thumbnail: "https://i.pinimg.com/736x/df/cd/04/dfcd04ffc289f808eea4a8bb2d5d4493.jpg",
-        url: "https://www.play-games.com/iframe/39711.html",
-        category: "Adventure"
-    },
-    {
-        id: "skribbl-io",
-        title: "Skribbl.io",
-        thumbnail: "https://i.pinimg.com/736x/60/f5/a0/60f5a0a3da5d402d781a7da65ccaabfe.jpg",
-        url: "https://skribbl.io/",
-        category: "IO"
-    },
-    {
-        id: "bloxd-io",
-        title: "Bloxd.io",
-        thumbnail: "./bloxd-io.jpg",
-        url: "https://games.crazygames.com/en_US/bloxdhop-io/index.html?v=2.8",
-        category: "IO"
-    },
-    {
-        id: "shell-shockers",
-        title: "Shell Shockers",
-        thumbnail: "https://i.pinimg.com/1200x/6a/ee/b7/6aeeb74002e9786da44fa12eddadf1ce.jpg",
-        url: "https://games.crazygames.com/en_US/shellshockersio/index.html",
-        category: "IO"
-    },
-    {
-        id: "pokemon-crown",
-        title: "Pokémon Crown",
-        thumbnail: "./pokemon-crown.jpg",
-        url: "https://www.retrogames.cc/embed/44327-pokemon-crown-beta-1-v9.html",
-        category: "Adventure"
+        category: "Pokémon"
     },
     {
         id: "pokemon-light-platinum",
@@ -341,7 +35,124 @@ export const games = [
         url: "./player.html?rom=roms%2Fpokemon-light-platinum.gba&title=Pok%C3%A9mon%20Light%20Platinum&core=gba",
         rom: "roms/pokemon-light-platinum.gba",
         core: "gba",
+        category: "Pokémon"
+    },
+    {
+        id: "pokemon-gaia",
+        title: "Pokémon Gaia",
+        thumbnail: "covers/pokemon-gaia.webp",
+        url: "./player.html?rom=roms%2Fpokemon-gaia.gba&title=Pok%C3%A9mon%20Gaia&core=gba",
+        rom: "roms/pokemon-gaia.gba",
+        core: "gba",
+        category: "Pokémon"
+    },
+    {
+        id: "pokemon-firered-rocket-edition",
+        title: "Pokémon FireRed: Rocket Edition",
+        thumbnail: "covers/pokemon-firered-rocket-edition.jpg",
+        url: "./player.html?rom=roms%2Fpokemon-firered-rocket-edition.gba&title=Pok%C3%A9mon%20FireRed%20Rocket%20Edition&core=gba",
+        rom: "roms/pokemon-firered-rocket-edition.gba",
+        core: "gba",
+        category: "Pokémon"
+    },
+    {
+        id: "pokemon-too-many-types-2",
+        title: "Pokémon Too Many Types 2",
+        thumbnail: "covers/pokemon-too-many-types-2.webp",
+        url: "./player.html?rom=roms%2Fpokemon-too-many-types-2.gba&title=Pok%C3%A9mon%20Too%20Many%20Types%202&core=gba",
+        rom: "roms/pokemon-too-many-types-2.gba",
+        core: "gba",
+        category: "Pokémon"
+    },
+    {
+        id: "pokemon-emerald",
+        title: "Pokémon Emerald",
+        thumbnail: "covers/pokemon-emerald.webp",
+        url: "./player.html?rom=roms%2Fpokemon-emerald.gba&title=Pok%C3%A9mon%20Emerald&core=gba",
+        rom: "roms/pokemon-emerald.gba",
+        core: "gba",
+        category: "Pokémon"
+    },
+    {
+        id: "pokemon-red",
+        title: "Pokémon FireRed / Red",
+        thumbnail: "covers/pokemon-red.webp",
+        url: "./player.html?rom=roms%2Fpokemon-red.gba&title=Pok%C3%A9mon%20FireRed%20%2F%20Red&core=gba",
+        rom: "roms/pokemon-red.gba",
+        core: "gba",
+        category: "Pokémon"
+    },
+    {
+        id: "pokemon-leafgreen",
+        title: "Pokémon LeafGreen",
+        thumbnail: "covers/pokemon-leafgreen.webp",
+        url: "./player.html?rom=roms%2Fpokemon-leafgreen.gba&title=Pok%C3%A9mon%20LeafGreen&core=gba",
+        rom: "roms/pokemon-leafgreen.gba",
+        core: "gba",
+        category: "Pokémon"
+    },
+    {
+        id: "pokemon-ruby",
+        title: "Pokémon Ruby",
+        thumbnail: "covers/pokemon-ruby.webp",
+        url: "./player.html?rom=roms%2Fpokemon-ruby.gba&title=Pok%C3%A9mon%20Ruby&core=gba",
+        rom: "roms/pokemon-ruby.gba",
+        core: "gba",
+        category: "Pokémon"
+    },
+    {
+        id: "pokemon-sapphire",
+        title: "Pokémon Sapphire",
+        thumbnail: "covers/pokemon-sapphire.webp",
+        url: "./player.html?rom=roms%2Fpokemon-sapphire.gba&title=Pok%C3%A9mon%20Sapphire&core=gba",
+        rom: "roms/pokemon-sapphire.gba",
+        core: "gba",
+        category: "Pokémon"
+    },
+    {
+        id: "pokemon-fusion-3",
+        title: "Pokémon Fusion 3",
+        thumbnail: "covers/pokemon-fusion-3.jpg",
+        url: "./player.html?rom=roms%2Fpokemon-fusion-3.gba&title=Pok%C3%A9mon%20Fusion%203&core=gba",
+        rom: "roms/pokemon-fusion-3.gba",
+        core: "gba",
+        category: "Pokémon"
+    },
+    {
+        id: "mario-kart-gba",
+        title: "Mario Kart: Super Circuit",
+        thumbnail: "covers/mariokart.webp",
+        url: "./player.html?rom=roms%2Fmariokart.gba&title=Mario%20Kart%20Super%20Circuit&core=gba",
+        rom: "roms/mariokart.gba",
+        core: "gba",
+        category: "Racing"
+    },
+    {
+        id: "zelda-minish-cap",
+        title: "Zelda: The Minish Cap",
+        thumbnail: "covers/zelda_minish.webp",
+        url: "./player.html?rom=roms%2Fzelda_minish.gba&title=Zelda%20The%20Minish%20Cap&core=gba",
+        rom: "roms/zelda_minish.gba",
+        core: "gba",
         category: "Adventure"
+    },
+    {
+        id: "super-mario-advance",
+        title: "Super Mario Advance",
+        thumbnail: "covers/supermarioadvance.webp",
+        url: "./player.html?rom=roms%2Fsupermarioadvance.gba&title=Super%20Mario%20Advance&core=gba",
+        rom: "roms/supermarioadvance.gba",
+        core: "gba",
+        category: "Platformer"
+    },
+    {
+        id: "sonic-advance",
+        title: "Sonic Advance",
+        thumbnail: "covers/sonic_advance.webp",
+        url: "./player.html?rom=roms%2Fsonic_advance.gba&title=Sonic%20Advance&core=gba",
+        rom: "roms/sonic_advance.gba",
+        core: "gba",
+        category: "Action"
     }
 ];
 
