@@ -208,17 +208,28 @@ export const games = [
     {
         id: "pokemon-unbound",
         title: "Pokémon Unbound",
-        thumbnail: "https://classicgamezone.com/games/covers/gba/pokemon-unbound.webp",
+        thumbnail: "covers/pokemon-unbound.webp",
         url: "./player.html?rom=roms%2Fpokemon-unbound.gba&title=Pok%C3%A9mon%20Unbound&core=gba",
         rom: "roms/pokemon-unbound.gba",
         core: "gba",
         category: "Adventure"
     },
     {
+        id: "pokemon-odyssey",
+        title: "Pokémon Odyssey",
+        thumbnail: "covers/pokemon-odyssey.webp",
+        url: "./player.html?rom=roms%2Fpokemon-odyssey.gba&title=Pok%C3%A9mon%20Odyssey&core=gba",
+        rom: "roms/pokemon-odyssey.gba",
+        core: "gba",
+        category: "Adventure"
+    },
+    {
         id: "pokemon-firered-rocket-edition",
         title: "Pokémon FireRed: Rocket Edition",
-        thumbnail: "https://www.webmulator.com/img/roms/thumbs/pokemon-firered-rocket-edition-thumb.jpg",
-        url: "./player.html?rom=roms%2Fpokemon-red.gba&title=Pok%C3%A9mon%20FireRed%20Rocket&core=gba",
+        thumbnail: "covers/pokemon-firered-rocket-edition.jpg",
+        url: "./player.html?rom=roms%2Fpokemon-firered-rocket-edition.gba&title=Pok%C3%A9mon%20FireRed%20Rocket%20Edition&core=gba",
+        rom: "roms/pokemon-firered-rocket-edition.gba",
+        core: "gba",
         category: "Adventure"
     },
     {
