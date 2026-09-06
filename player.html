@@ -523,6 +523,66 @@
             return resolveAppUrl(clean);
         }
 
+        let statusObserver = null;
+        function observeGameStatus() {
+            if (statusObserver) statusObserver.disconnect();
+            const gameContainer = document.getElementById('game');
+            if (!gameContainer) return;
+
+            statusObserver = new MutationObserver(() => {
+                const loadingText = gameContainer.querySelector('.ejs_loading_text');
+                if (loadingText && loadingText.innerText) {
+                    const txt = loadingText.innerText.trim();
+                    if (txt) {
+                        let display = txt;
+                        if (txt.includes('Download Game Data')) {
+                            const percent = txt.replace('Download Game Data', '').trim();
+                            display = 'Descargando datos del juego ' + (percent ? `(${percent})` : '...');
+                        } else if (txt.includes('Decompress Game Core')) {
+                            display = 'Descomprimiendo núcleo WebAssembly...';
+                        } else if (txt.includes('Download Game Core')) {
+                            display = 'Obteniendo núcleo de emulación...';
+                        } else if (txt.includes('Loading')) {
+                            display = 'Cargando componentes de emulador...';
+                        }
+                        setLoaderText(display);
+                    }
+                }
+
+                // Si el emulador inyecta su botón de inicio nativo o el canvas
+                const startBtn = gameContainer.querySelector('.ejs_start_button');
+                if (startBtn) {
+                    setLoaderText('Listo. Haz clic para iniciar');
+                    // Clic automático o en toque
+                    try { startBtn.click(); } catch(e) {}
+                }
+
+                const canvas = gameContainer.querySelector('canvas.ejs_canvas');
+                if (canvas) {
+                    setTimeout(() => {
+                        const overlay = document.getElementById('loader-overlay');
+                        if (overlay) overlay.style.display = 'none';
+                    }, 800);
+                }
+            });
+
+            statusObserver.observe(gameContainer, { childList: true, subtree: true, characterData: true });
+        }
+
+        // Reactivar audio en caso de que el navegador suspenda WebAudio
+        function ensureAudioActive() {
+            if (window.EJS_emulator && window.EJS_emulator.Module && window.EJS_emulator.Module.AL) {
+                try {
+                    window.EJS_emulator.Module.AL.currentCtx.sources.forEach(ctx => {
+                        if (ctx.gain && ctx.gain.context && ctx.gain.context.state === 'suspended') {
+                            ctx.gain.context.resume();
+                        }
+                    });
+                } catch(e) {}
+            }
+        }
+        ['click', 'keydown', 'touchstart'].forEach(evt => window.addEventListener(evt, ensureAudioActive));
+
         function tryLoadEmulator(candidateIndex, finalRomUrl, title, core) {
             const candidates = [
                 resolveAppUrl('emulatorjs/data/'),
@@ -545,6 +605,7 @@
             }
 
             // Configurar variables globales de EmulatorJS
+            window.EJS_DEBUG_XX = true; // Activa módulos completos con descompresión 7z/zip
             window.EJS_player = '#game';
             window.EJS_core = core;
             window.EJS_gameName = title;
@@ -560,7 +621,10 @@
             window.EJS_onGameStart = function() {
                 const overlay = document.getElementById('loader-overlay');
                 if (overlay) overlay.style.display = 'none';
+                ensureAudioActive();
             };
+
+            observeGameStatus();
 
             const existingScript = document.getElementById('ejs-loader-script');
             if (existingScript) existingScript.remove();
@@ -570,19 +634,21 @@
             script.src = currentLoaderScript;
             script.async = true;
 
-            script.onload = () => {
-                setTimeout(() => {
-                    const overlay = document.getElementById('loader-overlay');
-                    if (overlay) overlay.style.display = 'none';
-                }, 3000);
-            };
-
             script.onerror = () => {
                 console.warn('Fallo cargando ' + currentLoaderScript + ', probando siguiente opción...');
                 tryLoadEmulator(candidateIndex + 1, finalRomUrl, title, core);
             };
 
             document.body.appendChild(script);
+
+            // Timeout de seguridad de 35 segundos si la red está excesivamente lenta
+            setTimeout(() => {
+                const overlay = document.getElementById('loader-overlay');
+                const canvas = document.querySelector('#game canvas');
+                if (overlay && overlay.style.display !== 'none' && !canvas) {
+                    setLoaderText('Descargando archivo ROM pesado... Por favor espera');
+                }
+            }, 12000);
         }
 
         async function initEmulator(romUrl, title, core) {
