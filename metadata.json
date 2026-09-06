@@ -1,6 +1,6 @@
 {
-  "name": "Chapa67 games",
-  "description": "A clean, high-performance portal for browser games with iframe embedding and organized categories.",
+  "name": "Chapa67",
+  "description": "A clean, high-performance portal with iframe embedding and organized categories.",
   "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"

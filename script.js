@@ -5,7 +5,7 @@ export const games = [
         id: "retro-bowl",
         title: "Retro Bowl",
         thumbnail: "https://i.pinimg.com/736x/a4/d0/f8/a4d0f85ce65fc861379eb3eb631efd45.jpg",
-        url: "https://freegamesunblocked76.github.io/retro-bowl/",
+        url: "https://webglmath.github.io/retro-bowl/",
         category: "Sports"
     },
     {
@@ -79,24 +79,24 @@ export const games = [
         category: "Horror"
     },
     {
-        id: "smash-karts-unblocked",
+        id: "smash-karts",
         title: "Smash Karts",
         thumbnail: "https://i.pinimg.com/1200x/da/1b/bc/da1bbc70e0072b21eac07dc0282bbeea.jpg",
-        url: "https://unblocked-games.org/game/smash-karts.embed",
+        url: "https://smashkarts.io/",
         category: "Racing"
     },
     {
         id: "snake-io",
         title: "Snake.io",
         thumbnail: "https://i.pinimg.com/736x/c8/33/d3/c833d36150145eedc22bfb776f3a080b.jpg",
-        url: "https://unblocked-games.org/games/snake-io",
+        url: "https://snake.io/",
         category: "IO"
     },
     {
         id: "moto-x3m-pool-party",
         title: "Moto X3M Pool Party",
         thumbnail: "https://i.pinimg.com/736x/4d/26/ea/4d26ea45901779cfc13a78b5d327b990.jpg",
-        url: "https://html5.gamedistribution.com/f804d079d19f44d3b951ead4588e974a/?gd_sdk_referrer_url=https://unblocked-games.org/moto-x3m-pool-party/",
+        url: "https://html5.gamedistribution.com/f804d079d19f44d3b951ead4588e974a/",
         category: "Racing"
     },
     {
@@ -108,9 +108,115 @@ export const games = [
     },
     {
         id: "pokemon-red",
-        title: "Pokémon Red",
+        title: "Pokémon FireRed / Red",
         thumbnail: "https://i.pinimg.com/736x/34/51/6a/34516a812ed2e7935af90016cc0c6a87.jpg",
-        url: "https://maddox05.github.io/gba_emu/launcher.html#pokemonred",
+        url: "./player.html?rom=%2Froms%2Fpokemon-red.gba&title=Pok%C3%A9mon%20FireRed%20%2F%20Red&core=gba",
+        rom: "/roms/pokemon-red.gba",
+        core: "gba",
+        category: "Adventure"
+    },
+    {
+        id: "pokemon-emerald",
+        title: "Pokémon Emerald",
+        thumbnail: "https://www.webmulator.com/img/roms/thumbs/pokemon-emerlad-thumb.jpg",
+        url: "./player.html?rom=%2Froms%2Fpokemon-emerald.gba&title=Pok%C3%A9mon%20Emerald&core=gba",
+        rom: "/roms/pokemon-emerald.gba",
+        core: "gba",
+        category: "Adventure"
+    },
+    {
+        id: "pokemon-fusion-3",
+        title: "Pokémon Fusion 3",
+        thumbnail: "https://www.webmulator.com/img/roms/thumbs/pokemon-fusion-3-gba-thumb.jpg",
+        url: "./player.html?rom=%2Froms%2Fpokemon-fusion-3.7z&title=Pok%C3%A9mon%20Fusion%203&core=gba",
+        rom: "/roms/pokemon-fusion-3.7z",
+        core: "gba",
+        category: "Adventure"
+    },
+    {
+        id: "pokemon-leafgreen",
+        title: "Pokémon LeafGreen",
+        thumbnail: "https://i.pinimg.com/736x/34/51/6a/34516a812ed2e7935af90016cc0c6a87.jpg",
+        url: "./player.html?rom=%2Froms%2Fpokemon-leafgreen.gba&title=Pok%C3%A9mon%20LeafGreen&core=gba",
+        rom: "/roms/pokemon-leafgreen.gba",
+        core: "gba",
+        category: "Adventure"
+    },
+    {
+        id: "pokemon-ruby",
+        title: "Pokémon Ruby",
+        thumbnail: "https://i.pinimg.com/736x/34/51/6a/34516a812ed2e7935af90016cc0c6a87.jpg",
+        url: "./player.html?rom=%2Froms%2Fpokemon-ruby.gba&title=Pok%C3%A9mon%20Ruby&core=gba",
+        rom: "/roms/pokemon-ruby.gba",
+        core: "gba",
+        category: "Adventure"
+    },
+    {
+        id: "pokemon-sapphire",
+        title: "Pokémon Sapphire",
+        thumbnail: "https://i.pinimg.com/736x/34/51/6a/34516a812ed2e7935af90016cc0c6a87.jpg",
+        url: "./player.html?rom=%2Froms%2Fpokemon-sapphire.gba&title=Pok%C3%A9mon%20Sapphire&core=gba",
+        rom: "/roms/pokemon-sapphire.gba",
+        core: "gba",
+        category: "Adventure"
+    },
+    {
+        id: "pokemon-florasky",
+        title: "Pokémon Flora Sky",
+        thumbnail: "https://www.webmulator.com/img/roms/thumbs/pokemon-emerlad-thumb.jpg",
+        url: "./player.html?rom=%2Froms%2Fpokemon-florasky.gba&title=Pok%C3%A9mon%20Flora%20Sky&core=gba",
+        rom: "/roms/pokemon-florasky.gba",
+        core: "gba",
+        category: "Adventure"
+    },
+    {
+        id: "mario-kart-gba",
+        title: "Mario Kart: Super Circuit",
+        thumbnail: "https://i.pinimg.com/1200x/da/1b/bc/da1bbc70e0072b21eac07dc0282bbeea.jpg",
+        url: "./player.html?rom=%2Froms%2Fmariokart.gba&title=Mario%20Kart%20Super%20Circuit&core=gba",
+        rom: "/roms/mariokart.gba",
+        core: "gba",
+        category: "Racing"
+    },
+    {
+        id: "zelda-minish-cap",
+        title: "Zelda: The Minish Cap",
+        thumbnail: "https://i.pinimg.com/736x/4d/83/89/4d83893bc4e9db60dde7364ca4f1342c.jpg",
+        url: "./player.html?rom=%2Froms%2Fzelda_minish.gba&title=Zelda%20The%20Minish%20Cap&core=gba",
+        rom: "/roms/zelda_minish.gba",
+        core: "gba",
+        category: "Adventure"
+    },
+    {
+        id: "super-mario-advance",
+        title: "Super Mario Advance",
+        thumbnail: "https://i.pinimg.com/736x/4d/83/89/4d83893bc4e9db60dde7364ca4f1342c.jpg",
+        url: "./player.html?rom=%2Froms%2Fsupermarioadvance.gba&title=Super%20Mario%20Advance&core=gba",
+        rom: "/roms/supermarioadvance.gba",
+        core: "gba",
+        category: "Adventure"
+    },
+    {
+        id: "sonic-advance",
+        title: "Sonic Advance",
+        thumbnail: "https://i.pinimg.com/736x/02/c8/10/02c810eb31916fe4f3d90ffdd9546954.jpg",
+        url: "./player.html?rom=%2Froms%2Fsonic_advance.gba&title=Sonic%20Advance&core=gba",
+        rom: "/roms/sonic_advance.gba",
+        core: "gba",
+        category: "Action"
+    },
+    {
+        id: "pokemon-unbound",
+        title: "Pokémon Unbound",
+        thumbnail: "https://i.pinimg.com/1200x/53/8e/77/538e77453061ede2f5d488c6436b86ef.jpg",
+        url: "./player.html?rom=%2Froms%2Fpokemon-emerald.gba&title=Pok%C3%A9mon%20Unbound&core=gba",
+        category: "Adventure"
+    },
+    {
+        id: "pokemon-firered-rocket-edition",
+        title: "Pokémon FireRed: Rocket Edition",
+        thumbnail: "https://www.webmulator.com/img/roms/thumbs/pokemon-firered-rocket-edition-thumb.jpg",
+        url: "./player.html?rom=%2Froms%2Fpokemon-red.gba&title=Pok%C3%A9mon%20FireRed%20Rocket&core=gba",
         category: "Adventure"
     },
     {
@@ -149,52 +255,10 @@ export const games = [
         category: "Adventure"
     },
     {
-        id: "pokemon-unbound",
-        title: "Pokémon Unbound",
-        thumbnail: "https://i.pinimg.com/1200x/53/8e/77/538e77453061ede2f5d488c6436b86ef.jpg",
-        url: "https://unbound2.com/emu/index.html",
-        category: "Adventure"
-    },
-    {
         id: "pokemon-too-many-types",
         title: "Pokémon: Too Many Types",
         thumbnail: "https://th.bing.com/th/id/OIP.Iy8Ep2lUcOFa-wdzSwqbSQAAAA?w=270&h=138&c=7&r=0&o=7&pid=1.7&rm=3",
         url: "https://www.play-games.com/iframe/39233.html",
-        category: "Adventure"
-    },
-    {
-        id: "pokemon-fire-red-randomizer",
-        title: "Pokémon Fire Red Randomizer",
-        thumbnail: "https://i.pinimg.com/736x/34/51/6a/34516a812ed2e7935af90016cc0c6a87.jpg",
-        url: "https://www.play-games.com/iframe/39238.html",
-        category: "Adventure"
-    },
-    {
-        id: "pokemon-firered-rocket-edition",
-        title: "Pokémon FireRed: Rocket Edition",
-        thumbnail: "https://www.webmulator.com/img/roms/thumbs/pokemon-firered-rocket-edition-thumb.jpg",
-        url: "https://downloads.webmulator.com/play.php?emulator=1&console_slug=gameboy-advance&rom_url=%2Froms%2FPokemon+FireRed+Rocket+Edition.zip&thumb_url=https://www.webmulator.com/img/roms/thumbs/pokemon-firered-rocket-edition-thumb.jpg&rom_slug=pokemon-firered-rocket-edition",
-        category: "Adventure"
-    },
-    {
-        id: "pokemon-fusion-3",
-        title: "Pokémon Fusion 3",
-        thumbnail: "https://www.webmulator.com/img/roms/thumbs/pokemon-fusion-3-gba-thumb.jpg",
-        url: "https://pokedoku.co/emulatorjs/gameframe/pokemon-fusion-3",
-        category: "Adventure"
-    },
-    {
-        id: "pokemon-emerald",
-        title: "Pokémon Emerald",
-        thumbnail: "https://www.webmulator.com/img/roms/thumbs/pokemon-emerlad-thumb.jpg",
-        url: "https://downloads.webmulator.com/play.php?emulator=1&console_slug=gameboy-advance&rom_url=%2Froms%2F1986+-+Pokemon+Emerald+%28U%29%28TrashMan%29.zip&thumb_url=https://www.webmulator.com/img/roms/thumbs/pokemon-emerlad-thumb.jpg&rom_slug=pokemon-emerald",
-        category: "Adventure"
-    },
-    {
-        id: "pokemon-quetzal",
-        title: "Pokémon Quetzal",
-        thumbnail: "https://www.webmulator.com/img/roms/thumbs/pokemon-quetzal-gba-thumb.jpg",
-        url: "https://downloads.webmulator.com/play.php?emulator=1&console_slug=gameboy-advance&rom_url=%2Froms%2FPokemonQuetzalAlpha6v4.zip&thumb_url=https://www.webmulator.com/img/roms/thumbs/pokemon-quetzal-gba-thumb.jpg&rom_slug=pokemon-quetzal",
         category: "Adventure"
     },
     {
@@ -408,7 +472,7 @@ export function openGame(id) {
     if (titleEl) titleEl.innerText = game.title;
     
     const catEl = document.getElementById('player-game-category');
-    if (catEl) catEl.innerText = game.category;
+    if (catEl) catEl.innerText = game.rom ? `${game.category} • ROM Nativa` : game.category;
     
     // Set external link
     const externalBtn = document.getElementById('external-link');
@@ -420,6 +484,67 @@ export function openGame(id) {
     refreshIcons();
     
     window.scrollTo(0, 0);
+}
+
+export function loadCustomRomPlayer() {
+    activeGameId = 'custom-rom-player';
+    const galleryEl = document.getElementById('gallery-view');
+    const sidebarEl = document.getElementById('sidebar');
+    const searchEl = document.getElementById('search-container');
+    const playerEl = document.getElementById('player-view');
+    
+    if (galleryEl) galleryEl.classList.add('hidden');
+    if (sidebarEl) sidebarEl.classList.add('hidden');
+    if (searchEl) searchEl.classList.add('hidden');
+    if (playerEl) playerEl.classList.remove('hidden');
+    
+    const titleEl = document.getElementById('player-game-title');
+    if (titleEl) titleEl.innerText = 'Emulador GBA / Retro (Chromebook)';
+    
+    const catEl = document.getElementById('player-game-category');
+    if (catEl) catEl.innerText = 'ROMs Locales Sin Bloqueos';
+    
+    const externalBtn = document.getElementById('external-link');
+    if (externalBtn) {
+        externalBtn.onclick = () => window.open('./player.html', '_blank');
+    }
+
+    loadGameIframe('./player.html');
+    refreshIcons();
+    window.scrollTo(0, 0);
+}
+
+export function openRomDirectly(romUrl, title, core = 'gba') {
+    const playerUrl = `./player.html?rom=${encodeURIComponent(romUrl)}&title=${encodeURIComponent(title)}&core=${core}`;
+    activeGameId = 'direct-rom';
+    const galleryEl = document.getElementById('gallery-view');
+    const sidebarEl = document.getElementById('sidebar');
+    const searchEl = document.getElementById('search-container');
+    const playerEl = document.getElementById('player-view');
+    
+    if (galleryEl) galleryEl.classList.add('hidden');
+    if (sidebarEl) sidebarEl.classList.add('hidden');
+    if (searchEl) searchEl.classList.add('hidden');
+    if (playerEl) playerEl.classList.remove('hidden');
+    
+    const titleEl = document.getElementById('player-game-title');
+    if (titleEl) titleEl.innerText = title;
+    
+    const catEl = document.getElementById('player-game-category');
+    if (catEl) catEl.innerText = 'ROM Nativa';
+    
+    const externalBtn = document.getElementById('external-link');
+    if (externalBtn) {
+        externalBtn.onclick = () => window.open(playerUrl, '_blank');
+    }
+
+    loadGameIframe(playerUrl);
+    refreshIcons();
+    window.scrollTo(0, 0);
+}
+
+export function openGameWithRom(romUrl, title, core = 'gba') {
+    return openRomDirectly(romUrl, title, core);
 }
 
 export function loadGameIframe(url) {
@@ -509,6 +634,8 @@ function setupEventListeners() {
             reloadGame();
         } else if (action === 'toggle-fullscreen') {
             toggleFullscreen();
+        } else if (action === 'load-custom-rom') {
+            loadCustomRomPlayer();
         }
     });
 
@@ -543,6 +670,9 @@ if (typeof window !== 'undefined') {
     window.resetFilters = resetFilters;
     window.toggleFullscreen = toggleFullscreen;
     window.refreshIcons = refreshIcons;
+    window.loadCustomRomPlayer = loadCustomRomPlayer;
+    window.openRomDirectly = openRomDirectly;
+    window.openGameWithRom = openGameWithRom;
 }
 
 // Auto-run initialization

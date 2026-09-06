@@ -1,8 +1,8 @@
 {
-  "name": "unblocked-games-hub",
+  "name": "chapa67",
   "private": true,
   "version": "1.0.0",
-  "description": "Unblocked Games Hub",
+  "description": "Chapa67 Portal",
   "scripts": {
     "dev": "vite",
     "build": "vite build"
