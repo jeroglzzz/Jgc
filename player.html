@@ -284,7 +284,6 @@
             .hide-mobile { display: none; }
         }
     </style>
-    <link rel="stylesheet" href="./emulatorjs/data/emulator.css" onerror="this.onerror=null;">
 </head>
 <body>
     <!-- HEADER -->
@@ -458,35 +457,99 @@
         }
 
         function updateUIHeader() {
-            document.getElementById('game-title').textContent = currentTitle;
-            document.getElementById('core-badge').textContent = currentCore.toUpperCase();
+            const titleEl = document.getElementById('game-title');
+            if (titleEl) titleEl.textContent = currentTitle;
+            const badgeEl = document.getElementById('core-badge');
+            if (badgeEl) badgeEl.textContent = currentCore.toUpperCase();
         }
 
-        function initEmulator(romUrl, title, core) {
-            currentRom = romUrl;
-            currentTitle = title;
-            currentCore = core;
-            updateUIHeader();
-
+        function showLoader(titleText) {
             const overlay = document.getElementById('loader-overlay');
+            if (!overlay) return;
             overlay.style.display = 'flex';
-            document.getElementById('loader-text').textContent = 'Iniciando ' + title + '...';
+            overlay.innerHTML = `
+                <div class="spinner"></div>
+                <div id="loader-text" style="font-weight: 600; font-size: 14px; letter-spacing: 0.05em; color: #fff;">Iniciando ${titleText}...</div>
+                <div style="font-size: 11px; color: #64748b; font-family: monospace;">Modo Nativo Chromebook (Sin Bloqueos)</div>
+            `;
+        }
 
-            const container = document.getElementById('game');
-            container.innerHTML = '';
+        function setLoaderText(text) {
+            const el = document.getElementById('loader-text');
+            if (el) el.textContent = text;
+        }
 
-            const resolvedRom = resolveAppUrl(romUrl);
-            const localDataPath = resolveAppUrl('emulatorjs/data/');
-            const localLoaderScript = resolveAppUrl('emulatorjs/data/loader.js');
-            const cdnDataPath = 'https://cdn.emulatorjs.org/latest/data/';
-            const cdnLoaderScript = 'https://cdn.emulatorjs.org/latest/data/loader.js';
+        function showError(msg) {
+            const overlay = document.getElementById('loader-overlay');
+            if (!overlay) return;
+            overlay.style.display = 'flex';
+            overlay.innerHTML = `
+                <div style="color: #ef4444; font-weight: bold; margin-bottom: 8px; font-size: 15px;">Aviso del Emulador</div>
+                <p style="font-size: 12px; color: #94a3b8; max-width: 360px; margin-bottom: 14px; line-height: 1.5;">
+                    ${msg || 'No se pudo inicializar automáticamente el núcleo para esta ruta. Puedes cargar tu archivo ROM (.gba/.zip) directamente o elegir otro juego.'}
+                </p>
+                <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
+                    <button class="btn btn-primary" onclick="triggerFileInput()">Subir mi ROM (.gba / .zip)</button>
+                    <button class="btn" onclick="openRomSelector()">Elegir Juego</button>
+                    <button class="btn" onclick="window.location.reload()">Reintentar</button>
+                </div>
+            `;
+        }
+
+        function triggerFileInput() {
+            const input = document.getElementById('file-input');
+            if (input) {
+                input.value = '';
+                input.click();
+            }
+        }
+
+        async function getEffectiveRomUrl(rom) {
+            if (!rom) return rom;
+            if (rom.startsWith('blob:') || rom.startsWith('data:') || rom.startsWith('http://') || rom.startsWith('https://')) {
+                return rom;
+            }
+            const clean = rom.replace(/^\//, '');
+            const candidates = [
+                resolveAppUrl(clean),
+                resolveAppUrl('public/' + clean)
+            ];
+            for (const u of candidates) {
+                try {
+                    const res = await fetch(u, { method: 'HEAD' });
+                    if (res.ok) return u;
+                } catch(e) {}
+            }
+            return resolveAppUrl(clean);
+        }
+
+        function tryLoadEmulator(candidateIndex, finalRomUrl, title, core) {
+            const candidates = [
+                resolveAppUrl('emulatorjs/data/'),
+                resolveAppUrl('public/emulatorjs/data/'),
+                'https://cdn.emulatorjs.org/latest/data/'
+            ];
+
+            if (candidateIndex >= candidates.length) {
+                showError('No se pudo encontrar los componentes del emulador en las rutas configuradas. Puedes subir un archivo ROM desde tu Chromebook o verificar la conexión.');
+                return;
+            }
+
+            const currentDataPath = candidates[candidateIndex];
+            const currentLoaderScript = currentDataPath + 'loader.js';
+
+            if (candidateIndex === 1) {
+                setLoaderText('Probando ruta alternativa en servidor...');
+            } else if (candidateIndex === 2) {
+                setLoaderText('Conectando núcleo redundante...');
+            }
 
             // Configurar variables globales de EmulatorJS
             window.EJS_player = '#game';
             window.EJS_core = core;
             window.EJS_gameName = title;
-            window.EJS_gameUrl = resolvedRom;
-            window.EJS_pathtodata = localDataPath;
+            window.EJS_gameUrl = finalRomUrl;
+            window.EJS_pathtodata = currentDataPath;
             window.EJS_startOnLoaded = true;
             window.EJS_autorun = true;
             window.EJS_volume = 0.8;
@@ -495,56 +558,49 @@
             window.EJS_earlyLoad = true;
 
             window.EJS_onGameStart = function() {
-                overlay.style.display = 'none';
+                const overlay = document.getElementById('loader-overlay');
+                if (overlay) overlay.style.display = 'none';
             };
 
             const existingScript = document.getElementById('ejs-loader-script');
             if (existingScript) existingScript.remove();
 
-            function loadScript(src, onSuccess, onError) {
-                const s = document.createElement('script');
-                s.id = 'ejs-loader-script';
-                s.src = src;
-                s.async = true;
-                s.onload = onSuccess;
-                s.onerror = onError;
-                document.body.appendChild(s);
-            }
+            const script = document.createElement('script');
+            script.id = 'ejs-loader-script';
+            script.src = currentLoaderScript;
+            script.async = true;
 
-            // Primer intento: Cargar desde archivos locales (100% sin bloqueos escolares)
-            loadScript(localLoaderScript, () => {
+            script.onload = () => {
                 setTimeout(() => {
-                    overlay.style.display = 'none';
-                }, 2800);
-            }, () => {
-                console.warn('Loader local no disponible en esta ruta. Activando respaldo CDN...');
-                document.getElementById('loader-text').textContent = 'Conectando emulador (modo redundante)...';
-                window.EJS_pathtodata = cdnDataPath;
-                
-                // Segundo intento: Cargar desde CDN oficial de EmulatorJS
-                loadScript(cdnLoaderScript, () => {
-                    setTimeout(() => {
-                        overlay.style.display = 'none';
-                    }, 2800);
-                }, () => {
-                    overlay.innerHTML = `
-                        <div style="color: #ef4444; font-weight: bold; margin-bottom: 8px; font-size: 15px;">Aviso del Emulador</div>
-                        <p style="font-size: 12px; color: #94a3b8; max-width: 340px; margin-bottom: 14px; line-height: 1.5;">
-                            No se pudo inicializar el núcleo automáticamente para esta URL. Puedes cargar tu propia ROM (.gba/.zip) directamente o reintentar.
-                        </p>
-                        <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap;">
-                            <button class="btn btn-primary" onclick="document.getElementById('file-input').click()">Cargar mi ROM</button>
-                            <button class="btn" onclick="openRomSelector()">Elegir Juego</button>
-                            <button class="btn" onclick="window.location.reload()">Reintentar</button>
-                        </div>
-                    `;
-                });
-            });
+                    const overlay = document.getElementById('loader-overlay');
+                    if (overlay) overlay.style.display = 'none';
+                }, 3000);
+            };
+
+            script.onerror = () => {
+                console.warn('Fallo cargando ' + currentLoaderScript + ', probando siguiente opción...');
+                tryLoadEmulator(candidateIndex + 1, finalRomUrl, title, core);
+            };
+
+            document.body.appendChild(script);
+        }
+
+        async function initEmulator(romUrl, title, core) {
+            currentRom = romUrl;
+            currentTitle = title;
+            currentCore = core;
+            updateUIHeader();
+            showLoader(title);
+
+            const container = document.getElementById('game');
+            if (container) container.innerHTML = '';
+
+            const finalRomUrl = await getEffectiveRomUrl(romUrl);
+            tryLoadEmulator(0, finalRomUrl, title, core);
         }
 
         function selectRom(romUrl, title, core) {
             closeRomSelector();
-            // Actualizar URL sin recargar
             const newUrl = new URL(window.location.href);
             newUrl.searchParams.set('rom', romUrl);
             newUrl.searchParams.set('title', title);
