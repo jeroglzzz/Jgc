@@ -233,6 +233,24 @@ export const games = [
         category: "Adventure"
     },
     {
+        id: "pokemon-gaia",
+        title: "Pokémon Gaia",
+        thumbnail: "covers/pokemon-gaia.webp",
+        url: "./player.html?rom=roms%2Fpokemon-gaia.gba&title=Pok%C3%A9mon%20Gaia&core=gba",
+        rom: "roms/pokemon-gaia.gba",
+        core: "gba",
+        category: "Adventure"
+    },
+    {
+        id: "pokemon-too-many-types-2",
+        title: "Pokémon Too Many Types 2",
+        thumbnail: "covers/pokemon-too-many-types-2.webp",
+        url: "./player.html?rom=roms%2Fpokemon-too-many-types-2.gba&title=Pok%C3%A9mon%20Too%20Many%20Types%202&core=gba",
+        rom: "roms/pokemon-too-many-types-2.gba",
+        core: "gba",
+        category: "Adventure"
+    },
+    {
         id: "baldis-basics",
         title: "Baldi's Basics",
         thumbnail: "https://i.pinimg.com/736x/d4/c3/23/d4c3237e0f774238480452694d5428f6.jpg",
