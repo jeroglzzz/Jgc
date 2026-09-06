@@ -337,8 +337,10 @@ export const games = [
     {
         id: "pokemon-light-platinum",
         title: "Pokémon Light Platinum",
-        thumbnail: "https://i.pinimg.com/736x/33/c8/63/33c86322adcd25702299bda259c98fa3.jpg",
-        url: "https://w8.snokido.com/embed/pokemon-light-platinum",
+        thumbnail: "covers/pokemon-light-platinum.webp",
+        url: "./player.html?rom=roms%2Fpokemon-light-platinum.gba&title=Pok%C3%A9mon%20Light%20Platinum&core=gba",
+        rom: "roms/pokemon-light-platinum.gba",
+        core: "gba",
         category: "Adventure"
     }
 ];
