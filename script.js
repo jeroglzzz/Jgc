@@ -208,8 +208,10 @@ export const games = [
     {
         id: "pokemon-unbound",
         title: "Pokémon Unbound",
-        thumbnail: "https://i.pinimg.com/1200x/53/8e/77/538e77453061ede2f5d488c6436b86ef.jpg",
-        url: "./player.html?rom=roms%2Fpokemon-emerald.gba&title=Pok%C3%A9mon%20Unbound&core=gba",
+        thumbnail: "https://classicgamezone.com/games/covers/gba/pokemon-unbound.webp",
+        url: "./player.html?rom=roms%2Fpokemon-unbound.gba&title=Pok%C3%A9mon%20Unbound&core=gba",
+        rom: "roms/pokemon-unbound.gba",
+        core: "gba",
         category: "Adventure"
     },
     {
