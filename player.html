@@ -526,9 +526,11 @@
                 return rom;
             }
             const clean = rom.replace(/^\//, '');
+            const altExt = clean.endsWith('.gba') ? clean.replace(/\.gba$/, '.zip') : (clean.endsWith('.zip') ? clean.replace(/\.zip$/, '.gba') : null);
             const candidates = [
                 resolveAppUrl(clean),
-                resolveAppUrl('public/' + clean)
+                resolveAppUrl('public/' + clean),
+                ...(altExt ? [resolveAppUrl(altExt), resolveAppUrl('public/' + altExt)] : [])
             ];
             for (const u of candidates) {
                 try {

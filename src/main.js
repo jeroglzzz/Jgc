@@ -328,13 +328,6 @@ export const games = [
         category: "IO"
     },
     {
-        id: "pokemon-odyssey",
-        title: "Pokémon Odyssey",
-        thumbnail: "https://i.pinimg.com/236x/02/61/f7/0261f7cab89ef00bd2b95d11d00ab310.jpg",
-        url: "https://www.classicemu.com/en/games/pokemon-odyssey/play.html",
-        category: "Adventure"
-    },
-    {
         id: "pokemon-crown",
         title: "Pokémon Crown",
         thumbnail: "./pokemon-crown.jpg",
