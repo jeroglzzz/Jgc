@@ -1,6 +1,6 @@
 {
   "name": "Chapa67",
-  "description": "A clean, high-performance portal with iframe embedding and organized categories.",
+  "description": "A clean, high-performance GBA retro gaming portal and emulator featuring Pokémon ROMs, ROM hacks, and classics.",
   "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"

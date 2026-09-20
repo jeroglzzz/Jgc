@@ -29,6 +29,15 @@ export const games = [
         category: "Pokémon"
     },
     {
+        id: "pokemon-heart-and-soul",
+        title: "Pokémon Heart & Soul",
+        thumbnail: "covers/pokemon-heart-and-soul.webp",
+        url: "./player.html?rom=roms%2Fpokemon-heart-and-soul.gba&title=Pok%C3%A9mon%20Heart%20%26%20Soul&core=gba",
+        rom: "roms/pokemon-heart-and-soul.gba",
+        core: "gba",
+        category: "Pokémon"
+    },
+    {
         id: "pokemon-light-platinum",
         title: "Pokémon Light Platinum",
         thumbnail: "covers/pokemon-light-platinum.webp",
